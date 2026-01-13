@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/sine-wave.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sines</title>
+  </head>
+  <body class="h-screen w-screen overflow-hidden">
+    <div id="app" class="h-full w-full grid grid-cols-2 grid-rows-2 gap-0">
+      <button data-freq="50" class="freq-btn bg-cyan-500 hover:bg-cyan-600 text-white text-6xl font-bold transition-colors">
+        <span class="freq-value" contenteditable="true">50</span> Hz
+      </button>
+      <button data-freq="100" class="freq-btn bg-violet-500 hover:bg-violet-600 text-white text-6xl font-bold transition-colors">
+        <span class="freq-value" contenteditable="true">100</span> Hz
+      </button>
+      <button data-freq="500" class="freq-btn bg-fuchsia-500 hover:bg-fuchsia-600 text-white text-6xl font-bold transition-colors">
+        <span class="freq-value" contenteditable="true">500</span> Hz
+      </button>
+      <button data-freq="1000" class="freq-btn bg-rose-500 hover:bg-rose-600 text-white text-6xl font-bold transition-colors">
+        <span class="freq-value" contenteditable="true">1000</span> Hz
+      </button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+@import "tailwindcss/theme";
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+.freq-btn.active {
+  @apply ring-8 ring-inset ring-white brightness-125;
+}
+
+.freq-value {
+  cursor: text;
+  outline: none;
+  border-radius: 4px;
+}
+
+.freq-value:focus {
+  @apply bg-white/20;
+}
